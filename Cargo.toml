@@ -1,0 +1,10 @@
+[package]
+name = "matchit-method"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Small method-aware router built on top of matchit"
+
+[dependencies]
+http = "1"
+matchit = "0.8"
